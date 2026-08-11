@@ -1,0 +1,591 @@
+
+/* h2{
+    color:brown;
+}
+p{
+    color:purple;
+}
+button{
+    color:plum;
+}
+body{
+    background-color: black;
+}
+.click-btn{
+    color:yellow
+    background-color- blueviolet
+}
+/* color system  */
+/* rgb  */
+/* R = red, G = green, B = blue  */
+/* range = 0 to 255 for color  */
+ /* Agar red color form krna h to range red ko 255 grenn ko 0 and blue ko zero  */
+ /* example :  */
+ .register-btn{
+    color:wheat;
+    background-color: rgb(255, 0,0);
+ }
+
+ /* hexa decimal  */
+ /* range [00-ff] */
+ /* binary mein likha jata hai */
+ /* exxample red - #ff0000 it means red color  */
+ body{
+    background-color: #0f0d0d;
+ }
+ /* selector  */
+ /* 1 universal selector- *{} , here * = asterisk */
+ /* 2 element selector- it has highest priority */
+ /* example - h1{ */
+    /* color:grey; */
+ /* } */
+ /* 3 unique name selector - we can give individual unit a unique id and set a color  */
+ /* example:-  */ 
+ /* #myid{} */
+
+ #ISHITAONE{
+    color: blue;
+ }
+#ISHITATWO{
+    color:yellowgreen;
+}
+#YT{
+    color:white;
+    background-color:goldenrod;
+}
+
+/* class selector - .myclass{}  */
+.myclass{
+    color: red;
+}
+.ourclass{
+    color:pink;
+}
+
+#about{
+    color:blue;
+}
+
+.Heading{
+    color:red;
+}
+button{
+    color:blue;
+    background-color: white;
+}
+/* /* text align  - center,left,right  */
+p{
+    text-align: center;
+}
+.css{
+    text-align: right;
+}
+
+/* left= start, right = end for eng an hindi */
+#box{
+    text-align:start;
+    background-color: yellowgreen;
+}
+
+/* TEXT DECORATION - UNDERLINE,OVERLINE,LINETHROUGH */
+.textdecore{
+    text-decoration:  grey line-through;
+    text-align: start;
+    background-color: red;
+}
+a{
+    text-decoration: none;
+    
+}
+/*  TEXT PROPERTY 1.font weight- normal,bold,bolder,lighter
+2. font weight- 100-900 */
+#x{
+    font-weight: normal;
+}
+#y{
+    font-weight: bolder;
+}
+#z{
+    font-weight: lighter;
+}
+#w{
+    font-weight: 800;
+}
+/* FONT FAMILY- arial,roboto*/
+#two{
+    font-family: 'Segoe UI';
+}
+h6{
+    font-family: Arial;
+    background-color: red;
+}
+/*  ABSOLUTE- PIXELS 
+96px = 1 inch
+ */
+ #one{
+    font-size: 25px;
+ }
+ #two{
+    font-size: 50px;
+ }
+ #three{
+    font-size: large;
+ }
+#two{
+    font-size: 25px;
+}
+.lineheight{
+    font-size: 20px;
+    line-height: 25px;
+    color:grey;
+    text-align: start;
+    text-decoration: solid;
+}
+/*  TEXTTRANSFORM- UPPERCASE,LOWERCASE,CAPITALIZE,NONE */
+.lineheight{
+    text-transform: uppercase;
+}
+.ishita{
+ text-align: center;
+ text-transform: capitalize;
+ color: white;
+}
+*{
+    font-family: 'Times New Roman', Times, serif;
+}
+#outer{
+    font-size:25px;
+    color: red;
+}
+#inner{
+    font-size: 10px;
+    color: red;
+}
+/*  box model= height,width,border,padiing,margin */
+/*  height,width= horizontal and vertical area
+    padding= space , border= enclosed, margin = space between two box */
+.width{
+    height:100px;
+    width:700px;
+    background-color: pink;
+    text-align: center;
+    border: 8px;
+    border-style:double;
+    border-color: black;
+    border-radius: 15px;
+}
+/*  border shorthand */
+.short{
+    
+    border :5px solid red;
+    color:grey;
+    
+}
+/* border radius = used to round the corners */
+.short{
+    border-radius: 50%;
+}
+/* padding = left,rigght,top,bottom */
+#onee{
+    height: 100px;
+    width: 100px;
+    background-color: yellow;
+    border-radius: 7px;
+    /* padding-top: 20px; */
+    /* padding-right: 20px; */
+    /* padding-left: 20px; */
+    /* padding-bottom:20px; */
+    padding: 20px 20px 20px 20px;
+}
+/* shorthand = top,right,bottom,left its like clock wise formate  */
+
+/*  MARGIN = left,right,top,bottom */
+
+#twoo{
+    height: 100px;
+    width: 100px;
+    margin: 10px 20px 30px 40px;
+    background-color: red;
+}
+#ps{
+    height: 100px;
+    width: 100px;
+    background-color: green;
+    border-radius: 50%;
+    padding: 25px;
+    margin: 20px;
+}
+#pss{
+    height: 100px;
+    width: 100px;
+    border-radius: 50%;
+    background-color: red;
+    padding: 25px;
+    margin: 20px;
+}
+#psl{
+    height: 100px;
+    width: 100px;
+    background-color: yellow;
+    border-radius: 50%;
+    padding: 25px;
+    margin: 20px;
+}
+*{
+    color: white;
+    padding: 0;
+    margin: 0;
+}
+#navbar {
+    
+    
+    height: 60px;
+    background-color: #0f1111;
+    ;
+     
+}
+button{
+    background-color: #f08806;
+}
+#logo{
+    color: #f08806;
+    font-size: 25px;
+}
+a{
+    margin-right: 200px;
+}
+/* DISPLAY PROPERTY - BLOCK/INLINE/INLINE-BLOCK/NONE */
+/* block - 100% width example= div,h1 */
+/* inline - required width = a,input,button */
+#inline{
+    background-color: aqua;
+    display: inline;
+}
+
+#block{
+    display: block;
+}
+#box{
+    display: inline-block;
+    height: 100px;
+    width: 100px;
+    padding: 25px;
+    margin: 25px;
+}
+/*  isme margin and padding ekdm perfectly area cover krenge */
+
+/*  visibility-hidden = it acquires space instead the element (none) it cant acquire any space or block */
+/*  ALPHA CHANEEL= RGBA here a stands for alpha */
+/*  its opacity is between 0 to 1 */
+#opacity{
+    color: rgba(255, 0,0, 0.7);
+}
+/* units in css - relative = % , em, rem */
+#box1{
+    height: 100px;
+    width: 100px;
+    background-color: blue;
+    font-size: 10px;
+}
+#box2{
+    height: 50px;
+    width: 60%;
+    background-color: yellow;
+    margin-left: 10%;
+    font-size: 3em;
+}
+/* em = relative to the font size of parent */
+
+/*  here 3em means it has triple font size of box 1 */
+/* in case of width it increases compare to font size */
+
+/*  rem =  font size of root element */
+/*  posotion = how an element is positioned  */
+/*  there are four = static,relative,absolute,fixed */
+#pos1{
+    height: 100px;
+    width: 100px;
+    background-color: aqua;
+    border: 2px solid black;
+    border-radius: 2px;
+    font-size: 2em;
+    display: inline-block;
+    position: fixed;
+    
+}
+#pos2{
+    height: 100px;
+    width: 100px;
+    background-color: aqua;
+    border: 2px solid black;
+    border-radius: 2px;
+    font-size: 2em;
+    display: inline-block;
+    background-image: url("deer.jpg");
+    background-size: cover;
+}
+#pos3{
+    height: 100px;
+    width: 100px;
+    background-color: red;
+    border: 2px solid black;
+    border-radius: 2px;
+    font-size: 2em;
+    display: inline-block;
+    position: relative;
+    top: 20px;
+    left: 10px;
+    z-index: -1;
+    background-image: url("");
+
+}
+#pos4{
+    height: 100px;
+    width: 100px;
+    background-color: aqua;
+    border: 2px solid black;
+    border-radius: 2px;
+    font-size: 2em;
+    display: inline-block;
+    position: static;
+}
+/*  sticky = stick position */
+/*  z-index= jitna z-index element ki priority bhi utni lvl */
+/* in static position we cant apply z index */
+
+
+/* BACKGROUND IMAGE = URL */
+
+/* flexbox = flexible box layout */
+/* flex cointainer,main axis,cross axis,flex item  both axis is in 90 degree angle and its 1-d */
+body{
+    text-align: center;
+    background-color: black;
+    h1{
+        color: brown;
+        height: 100;
+        width: 100;
+    }
+    
+}
+div{
+    display: inline-block;
+    border: 2px solid black;
+    height: 50;
+    width: 50;
+    display: flex;
+    flex-direction:row;
+    padding: 25px;
+    margin: 25px;
+    
+}
+#cointainer{
+    height: 100px;
+    width: 100px;
+    display: flex;
+    flex-direction:row ;
+    justify-content: space-evenly;
+    flex-wrap: wrap;
+    align-items: center;
+    align-content: flex-start;
+    
+
+}
+
+#b1{
+    color: red;
+    background-color: #0f0d0d;
+    height: 100;
+    width: 40;
+    
+}
+#b2{
+    color: #f08806;
+    
+    border: 3px solid black;
+    background-color: #f08806;
+    height: 50;
+    width: 70;
+}
+#b3{
+    color: aqua;
+    
+    border: 3px solid black;
+    background-color: yellowgreen;
+}
+#b4{
+    color: blue;
+    
+    border: 3px solid black;
+    background-color: blueviolet;
+    align-self: flex-end;
+}
+#b5{
+    color: darksalmon;
+    
+    border: 3px solid black;
+    background-color: cadetblue;
+    height: 100;
+    width: 100;
+}
+/* flexbox direction = how flex item are placed in a flex cointainer ,along which axis and direction
+
+there are 4 types = row(default), row reverse, column, column reverse*/
+
+/*  row = left to right
+
+row reverse = right to left
+
+ colummn = */
+ .navbar{
+
+    display: inline-block;
+    display: flex;
+    flex-direction: row;
+    justify-content: space-evenly;
+    list-style-type: none;
+    background-color: blue;
+ }
+ .outer{
+    height: 400px;
+    width: 400px;
+    background-color: green;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+ }
+ .inner{
+    height: 200px;
+    width: 200px;
+    background-color: darkkhaki;
+    
+ }
+
+ /*  media queries= helps create a responsive website */
+
+ .media{
+    height: 50px;
+    width: 50px;
+    background-color: palevioletred;
+ }
+ @media (width:600px){
+    div{
+        background-color: aqua;
+    }
+ }
+ @media (min-width:600px){
+    div{
+        background-color: green;
+    }
+ }
+ /*  transition property= enable to define the transition between two state of an element */
+ .trans{
+    height: 100px;
+    width: 100px;
+    background-color: cadetblue;
+    border: 2px solid black;
+    /* transition-duration: 2s;
+    transition-property: all;
+    transition-timing-function: linear;
+    transition-delay: 0.5s; */
+    transition: all 2s ease 1s;
+    transform: rotate(90deg);
+ }
+ .trans:hover{
+    background-color: #f08806;
+    color: black;
+    font-size: 30px;
+ }
+ .trans:active{
+    background-color: cyan;
+    color: chocolate;
+ }
+
+ /*  transform= 2d and 3d transformstion to an element 
+ like rotate */
+ .trans{
+    transform: rotate(45 degree);
+    transform: scale(1,1);
+    transform: translateY(300px,200px);
+    transform: skew(30deg);
+ }
+
+ .animation{
+    background-color: yellow;
+    height: 100px;
+    width: 100px;
+    color: #0f1111;
+    animation-name: coloranimate;
+    animation-duration: 0.25ms;
+    animation-timing-function: ease-in;
+    animation-delay: 0s;
+    /* animation-iteration-count: infinite;  */
+    animation-direction:normal;
+    
+ }
+ @keyframes coloranimate{
+    from{left: 0px;}
+    to{left: 200px;}
+ }
+ .ani{
+    background-color: aqua;
+    color: black;
+    animation: paragraph 2s ease 1s infinite normal;
+ }
+ @keyframes paragraph{
+    from{background-color: aqua;}
+    to{background-color: blue;}
+ }
+
+ .per{
+    height: 100px;
+    width: 100px;
+    background-color: darkred;
+    color: black;
+    animation: percentage 2s linear 1s infinite alternate;
+    transform: skew(45deg);
+ }
+ @keyframes percentage{
+    0%{background-color: darkred;}
+    50%{background-color: blue;}
+    100%{background-color: forestgreen;}
+ }
+
+ .practice{
+    height: 100px;
+    width: 100px;
+    border: 10px solid green;
+    border-top: 10px solid pink;
+    border-radius: 50%;
+    background-color: black;
+    transform: rotate(0deg);
+    transform: rotate(360deg);
+    animation-duration: 3s;
+    animation-name: practice;
+    animation-timing-function: ease-in;
+    animation-delay: 1s;
+    animation-iteration-count: 5;
+    animation-direction: normal;
+    
+ }
+
+ @keyframes practice{
+    from{
+transform: rotate(0deg);
+ }
+ to{
+    transform: rotate(360deg);
+ }
+}
+
+
+
+
+    
+
+
+
+
+    
+
+
